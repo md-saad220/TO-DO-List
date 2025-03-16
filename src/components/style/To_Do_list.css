@@ -1,0 +1,391 @@
+/* General container styling
+
+.todo-container{
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: #f9f9f9;
+    border-radius: .5rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Title */
+/* h2{
+    margin-bottom: 1rem;
+    color: #333;
+} */ 
+
+/* Input container */
+/* .input-container{
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.task-input{
+    flex: 1;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.task-input:focus{
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Add btn */
+/* .add-btn{
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3 ease;
+}
+
+.add-btn:hover{
+    background-color: #0056b3;
+}
+
+/* Task List styling*/
+/* .task-list{
+    list-style: none;
+    padding: 0;
+}   */
+/* 
+.task-item{
+    padding: 0.8rem;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    transition: background-color 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-item span {
+    cursor: pointer;
+}
+
+.delete-btn {
+    padding: 0.4rem 0.8rem;
+    color: #fff;
+    font-size: 0.87rem;
+    background-color: #dc3545;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+} */
+
+/* .delete-btn:hover{
+    background-color: #a71d2a;
+} */
+
+
+/* .todo-container {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.add-btn, .clear-btn {
+    padding: 8px 12px;
+    border: none;
+    background: #28a745;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-btn:hover, .clear-btn:hover {
+    background: #218838;
+}
+
+.task-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f9fa;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.task-item.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.task-content {
+    cursor: pointer;
+    flex: 1;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+}
+
+.empty-message {
+    color: gray;
+    font-style: italic;
+} */
+
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* To-Do List Container */
+.todo-container {
+    width: 100%;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    color: white;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    animation: slideIn 1s ease-in-out;
+}
+
+/* Input & Button Container */
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    animation: slideIn 1s ease-in-out;
+}
+
+/* Task Input */
+.task-input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.task-input:focus {
+    background: #f3f3f3;
+}
+
+/* Add Task Button */
+.add-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.add-btn:hover {
+    background: #218838;
+    transform: scale(1.05);
+}
+
+/* Task List */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Task Item */
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.task-item:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Completed Task */
+.task-item.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    transform: scale(1.2);
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+input[type="checkbox"]:checked {
+    transform: scale(1.4);
+}
+
+/* Task Content */
+.task-content {
+    flex: 1;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.3s ease-in-out;
+}
+
+.task-content:hover {
+    color: #ffdf00;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #dc3545;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+    animation: shake 0.3s ease-in-out;
+}
+
+/* Clear All Button */
+.clear-btn {
+    background: #ff4747;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    margin-top: 10px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.clear-btn:hover {
+    background: #e63e3e;
+    transform: scale(1.05);
+}
+
+/* Empty Message */
+.empty-message {
+    color: #ddd;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* 🎬 Animations */
+
+/* Fade-in effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide-in effect */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Shake effect for delete button */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-3px); }
+    50% { transform: translateX(3px); }
+    75% { transform: translateX(-3px); }
+    100% { transform: translateX(0); }
+}
